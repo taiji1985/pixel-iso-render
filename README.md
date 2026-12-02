@@ -2,6 +2,8 @@
 
 **Draw 2:1 isometric pixel scenes with code, not vibes.**
 
+[English](README.en.md)
+
 用代码按 2:1 等距规则渲染 2D 像素游戏素材效果图：铺透视网格、按坐标摆方块、统一调色板与光照、1px 描边。
 
 ![demo](examples/demo.png)
